@@ -175,6 +175,10 @@ a.credito:hover {
     font-size: 14px;
 }
 
+.thiago.post {
+    margin-left: 8px;
+}
+
 .thiago-pst > div {
     width: 700px;
 }

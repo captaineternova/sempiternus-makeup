@@ -58,7 +58,7 @@ display: none;
 .post6-txt i {font-style:italic !important;} 
 
 .post6 div::-webkit-scrollbar {width:0px !important;} 
-#hyn strong {color:#7c3535;} 
+#hyn strong {color:var(--accau5);} 
 .content.clearfix div strong i {color: var(--accau1);} 
 
 /*EDICIÓN AMBIENTAL*/ 
@@ -67,13 +67,14 @@ body {
 --accau2:#333; 
 --accau3:var(--color); 
 --accau4:var(--cicon); 
+--accau5:#7c3535;
 --grd: linear-gradient(to left, var(--accau1), var(--accau2)); 
 --grd-2: linear-gradient(to left, var(--accau1), var(--accau2)); 
 --acento-base:var(--accau1);
 --header-img: url(https://i.postimg.cc/Twk7KNMF/Blood-Echoes.png);
 }
 
-sprd:before {content:"—˖⁺‧₊☽◯☾₊‧⁺˖—" !important;color: var(--accau4) !important;}
+sprd:before {content:"—˖⁺‧₊☽◯☾₊‧⁺˖—" !important;color: var(--accau5) !important;}
 
 .sem-i-d>div:nth-of-type(2)>i:before { 
 content: "\f252"; 

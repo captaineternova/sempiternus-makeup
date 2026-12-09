@@ -1,1 +1,45 @@
 /*TEMA DE NAVIDAD*/
+
+
+/*GRAFICOS*/ 
+/*Avatares*/ 
+av>a[href="/u835"] img,
+.pj-richard-lawrence .atara-avatar img { 
+content: url(https://i.postimg.cc/CLvKVdDc/0YTIe4x.png); 
+} 
+
+av>a[href="/u851"] img,
+.pj-hyun-dahl .atara-avatar img { 
+content: url(https://i.postimg.cc/5NdwwqVj/Hyumpiro.png); 
+} 
+
+av>a[href="/u1289"] img { 
+content: url(https://i.postimg.cc/CLvKVdDc/0YTIe4x.png); 
+} 
+
+av>a[href="/u1133"] img { 
+content: url(https://i.postimg.cc/5NdwwqVj/Hyumpiro.png); 
+} 
+
+/*Miniaturas*/ 
+.semp-r-c-t-icon img { 
+content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png); 
+} 
+
+/*EDICION POST*/
+.semp-r-c-text:before {
+    content: "";
+    display: block;
+    background: url(https://i.postimg.cc/1z5dwQKw/Xmax-png.png);
+    height: 270px;
+    position: absolute;
+    width: 868px;
+    margin-top: -85px;
+    background-repeat: no-repeat;
+    margin-left: -60px;
+}
+
+.semp-r-c-text {
+    overflow: hidden;
+    position: relative;
+}

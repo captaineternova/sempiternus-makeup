@@ -20,7 +20,7 @@ content: url(https://i.postimg.cc/5NdwwqVj/Hyumpiro.png);
 
 /*Miniaturas*/ 
 .semp-r-c-t-icon img { 
-content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png); 
+content: url(https://i.postimg.cc/4NKcnZxV/Xmax-Mini.png); 
 } 
 
 /*EDICION POST*/
@@ -44,6 +44,7 @@ content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png);
 .post-xmax {
     --xmax-color:#7b0b00;
     --xmax-light:#f3eede;
+    --xmax-light-2:#a8a18d;
 }
 
 .post-xmax p {
@@ -79,7 +80,7 @@ content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png);
     color: transparent !important;
     font-family: 'Inter';
     margin-right: 20px;
-    text-shadow: 2px 2px 4px var(--xmax-light);
+    text-shadow: 2px 2px 4px var(--xmax-light-2);
 }
 
 .day .post-xmax h4 b {
@@ -109,6 +110,7 @@ content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png);
     right: 0;
     margin-left: 285px;
     justify-content: flex-end;
+    gap: 5px;
 }
 
 .post-xmax h5 a {
@@ -127,20 +129,20 @@ content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png);
 .post-xmax p:after {
     content: "\f1ab";
     font-family: 'uicons-solid-rounded';
-    color: transparent;
-    font-size: 85px;
-    line-height: 85px;
+    color: var(--bckg-1);
+    font-size: 40px;
+    line-height: 35px;
     position: absolute;
-    left: 285px;
+    left: 305px;
     margin-top: 60px;
-    background: linear-gradient(to bottom, var(--bckg-1), var(--xmax-color));
+    background: linear-gradient(to bottom, var(--bckg-1), var(--accent));
     background-clip: text;
     display: block;
     width: 200px;
 }
 
 .post-xmax p i {
-  color:var(--xmax-light);
+  color:var(--xmax-light-2);
 }
 
 .day .post-xmax p i {

@@ -2,20 +2,20 @@
 /*Avatares*/ 
 av>a[href="/u835"] img,
 .pj-richard-lawrence .atara-avatar img { 
-content: url(https://i.postimg.cc/CLvKVdDc/0YTIe4x.png); 
+content: url(https://i.postimg.cc/pXh1JC80/Xmax2.png); 
 } 
 
 av>a[href="/u851"] img,
 .pj-hyun-dahl .atara-avatar img { 
-content: url(https://i.postimg.cc/5NdwwqVj/Hyumpiro.png); 
+content: url(https://i.postimg.cc/Gh8SxKGr/Xmax1.png); 
 } 
 
 av>a[href="/u1289"] img { 
-content: url(https://i.postimg.cc/CLvKVdDc/0YTIe4x.png); 
+content: url(https://i.postimg.cc/KvksDfL5/Xmax4.png); 
 } 
 
 av>a[href="/u1133"] img { 
-content: url(https://i.postimg.cc/5NdwwqVj/Hyumpiro.png); 
+content: url(https://i.postimg.cc/xTJF35H4/Xmax3.png); 
 } 
 
 /*Miniaturas*/ 
@@ -149,9 +149,7 @@ content: url(https://i.postimg.cc/4NKcnZxV/Xmax-Mini.png);
   color:var(--xmax-color);
 }
 
-.signature_div {
-    height: 35px;
-}
+.signature_div {visibility: hidden;height: 0px;} 
 
 .semp-r-c-t-icon img {
     mix-blend-mode: luminosity;

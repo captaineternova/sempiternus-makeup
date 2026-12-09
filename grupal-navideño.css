@@ -67,6 +67,7 @@ content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png);
     flex-wrap: wrap;
     position: relative;
     padding: 1rem;
+    justify-content: flex-end;
 }
 
 .post-xmax h4 b {
@@ -83,6 +84,28 @@ content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png);
     text-shadow: 2px 2px 4px var(--xmax-color);
 }
 
+.post-xmax h4 span {
+    padding: 1rem;
+    border-radius: 1rem;
+    place-self: flex-end;
+    font-family: arial;
+    font-weight: 100;
+    text-transform: uppercase;
+    letter-spacing: 8px;
+    font-size: 8px;
+    opacity: 0.8;
+}
 
+.post-xmax h5 {
+    display: flex;
+    width: 500px;
+    margin: 0 auto;
+    text-align: right;
+    margin-top: -30px;
+    position: relative;
+    right: 0;
+    margin-left: 285px;
+    justify-content: flex-end;
+}
 
 

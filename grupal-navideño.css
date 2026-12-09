@@ -43,3 +43,46 @@ content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png);
     overflow: hidden;
     position: relative;
 }
+.post-xmax {
+    --xmax-color:#7b0b00;
+    --xmax-light:#f3eede;
+}
+
+.post-xmax p {
+    width: 35rem;
+    margin: 0 auto;
+    z-index: 10;
+    position: relative;
+    padding: 3rem;
+    background: linear-gradient(to bottom, transparent, var(--bckg-3));
+    border-radius: 1rem;
+    font: 14px / 18px Poppins;
+    border-bottom: 3.5rem solid var(--xmax-color);
+}
+
+.post-xmax h4 {
+    display: flex;
+    width: 100%;
+    text-align: right;
+    flex-wrap: wrap;
+    position: relative;
+    padding: 1rem;
+}
+
+.post-xmax h4 b {
+    font-size: 60px;
+    line-height: 41px;
+    flex: stretch;
+    color: transparent !important;
+    font-family: 'Inter';
+    margin-right: 20px;
+    text-shadow: 2px 2px 4px var(--xmax-light);
+}
+
+.day .post-xmax h4 b {
+    text-shadow: 2px 2px 4px var(--xmax-color);
+}
+
+
+
+

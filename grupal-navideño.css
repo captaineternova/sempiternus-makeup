@@ -55,7 +55,11 @@ content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png);
     background: linear-gradient(to bottom, transparent, var(--bckg-3));
     border-radius: 1rem;
     font: 14px / 18px Poppins;
-    border-bottom: 3.5rem solid var(--xmax-color);
+    border-bottom: 3.5rem solid var(--xmax-light);
+}
+
+.day .post-xmax p {
+   border-bottom: 3.5rem solid var(--xmax-color);
 }
 
 .post-xmax h4 {
@@ -92,6 +96,7 @@ content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png);
     letter-spacing: 8px;
     font-size: 8px;
     opacity: 0.8;
+    margin-right: 10px;
 }
 
 .post-xmax h5 {
@@ -117,4 +122,35 @@ content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png);
 
 .post-xmax h5 a:last-of-type {
     background: #425237;
+}
+
+.post-xmax p:after {
+    content: "\f1ab";
+    font-family: 'uicons-solid-rounded';
+    color: transparent;
+    font-size: 85px;
+    line-height: 85px;
+    position: absolute;
+    left: 285px;
+    margin-top: 60px;
+    background: linear-gradient(to bottom, var(--bckg-1), var(--xmax-color));
+    background-clip: text;
+    display: block;
+    width: 200px;
+}
+
+.post-xmax p i {
+  color:var(--xmax-light);
+}
+
+.day .post-xmax p i {
+  color:var(--xmax-color);
+}
+
+.signature_div {
+    height: 35px;
+}
+
+.semp-r-c-t-icon img {
+    mix-blend-mode: luminosity;
 }

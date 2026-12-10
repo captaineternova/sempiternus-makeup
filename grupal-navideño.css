@@ -45,6 +45,7 @@ content: url(https://i.postimg.cc/4NKcnZxV/Xmax-Mini.png);
     --xmax-color:#7b0b00;
     --xmax-light:#f3eede;
     --xmax-light-2:#a8a18d;
+    --xmax-green:#425237;
 }
 
 .post-xmax p {
@@ -123,7 +124,7 @@ content: url(https://i.postimg.cc/4NKcnZxV/Xmax-Mini.png);
 }
 
 .post-xmax h5 a:last-of-type {
-    background: #425237;
+    background:var(--xmax-green) !important;
 }
 
 .day .post-xmax h5 a {

@@ -85,7 +85,7 @@ content: url(https://i.postimg.cc/4NKcnZxV/Xmax-Mini.png);
 }
 
 .day .post-xmax h4 b {
-    text-shadow: 2px 2px 4px var(--xmax-color);
+    text-shadow: 2px 2px 4px var(--xmax-green);
 }
 
 .post-xmax h4 span {

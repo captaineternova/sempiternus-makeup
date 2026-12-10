@@ -57,7 +57,7 @@ content: url(https://i.postimg.cc/4NKcnZxV/Xmax-Mini.png);
     background: linear-gradient(to bottom, transparent, var(--bckg-3));
     border-radius: 1rem;
     font: 14px / 18px Poppins;
-    border-bottom: 3.5rem solid var(--xmax-light-2);
+    border-bottom: 3.5rem solid var(--xmax-color);
 }
 
 .day .post-xmax p {

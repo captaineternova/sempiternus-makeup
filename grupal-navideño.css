@@ -56,7 +56,7 @@ content: url(https://i.postimg.cc/4NKcnZxV/Xmax-Mini.png);
     background: linear-gradient(to bottom, transparent, var(--bckg-3));
     border-radius: 1rem;
     font: 14px / 18px Poppins;
-    border-bottom: 3.5rem solid var(--xmax-light);
+    border-bottom: 3.5rem solid var(--xmax-light-2);
 }
 
 .day .post-xmax p {
@@ -80,7 +80,7 @@ content: url(https://i.postimg.cc/4NKcnZxV/Xmax-Mini.png);
     color: transparent !important;
     font-family: 'Inter';
     margin-right: 20px;
-    text-shadow: 2px 2px 4px var(--xmax-light-2);
+    text-shadow: 2px 2px 4px var(--xmax-light);
 }
 
 .day .post-xmax h4 b {

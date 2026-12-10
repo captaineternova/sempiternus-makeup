@@ -115,7 +115,7 @@ content: url(https://i.postimg.cc/4NKcnZxV/Xmax-Mini.png);
 
 .post-xmax h5 a {
     color: var(--bckg-1);
-    background: var(--xmax-color);
+    background: var(--xmax-light-2);
     padding: 2px 10px;
     border-radius: 1rem;
     font-family: 'Poppins';
@@ -124,6 +124,10 @@ content: url(https://i.postimg.cc/4NKcnZxV/Xmax-Mini.png);
 
 .post-xmax h5 a:last-of-type {
     background: #425237;
+}
+
+.day .post-xmax h5 a {
+    background:var(--xmax-color);
 }
 
 .post-xmax p:after {

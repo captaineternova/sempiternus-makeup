@@ -36,7 +36,7 @@ width:94em;
 display: none; 
 } 
 
-#p52484 .semp-r-c-t-icon img {content: url(https://i.postimg.cc/v843M7yd/image.png)} 
+#p52484 .semp-r-c-t-icon img {content: url(https://i29.servimg.com/u/f29/20/62/41/67/image16.png)} 
 
 #p52484 .semp-r-c-t-datos.icon-grupo { 
 display: none; 
@@ -71,7 +71,7 @@ body {
 --grd: linear-gradient(to left, var(--accau1), var(--accau2)); 
 --grd-2: linear-gradient(to left, var(--accau1), var(--accau2)); 
 --acento-base:var(--accau1);
---header-img: url(https://i.postimg.cc/Twk7KNMF/Blood-Echoes.png);
+--header-img: url(https://i29.servimg.com/u/f29/20/62/41/67/image15.png);
 }
 
 sprd:before {content:"—˖⁺‧₊☽◯☾₊‧⁺˖—" !important;color: var(--accau5) !important;}
@@ -86,12 +86,12 @@ content: "\f186" !important;
 } 
 
 .sem-header { 
-background-image: url(https://i.postimg.cc/Twk7KNMF/Blood-Echoes.png); 
+background-image: url(https://i29.servimg.com/u/f29/20/62/41/67/image15.png); 
 } 
 
 body, body.night { 
 margin-top: 0 !important; 
-background: url(https://i.postimg.cc/L8S5bLbM/AUBloodFondo.png), var(--bckg-1); 
+background: url(https://i29.servimg.com/u/f29/20/62/41/67/image14.png), var(--bckg-1); 
 background-attachment: fixed; 
 background-position: center; 
 background-size: cover; 
@@ -200,21 +200,21 @@ display: none;
 /*Avatares*/ 
 av>a[href="/u835"] img,
 .pj-richard-lawrence .atara-avatar img { 
-content: url(https://i.postimg.cc/CLvKVdDc/0YTIe4x.png); 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/0ytie410.png); 
 } 
 
 av>a[href="/u851"] img,
 .pj-hyun-dahl .atara-avatar img { 
-content: url(https://i.postimg.cc/5NdwwqVj/Hyumpiro.png); 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/hyumpi10.png); 
 } 
 
 /*Miniaturas*/ 
 .ciudadanos .semp-r-c-t-icon img, .pj-richard-lawrence .atara-content img { 
-content: url(https://i.postimg.cc/wBpLkxTg/Mini-RL.png); 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/mini-r10.png); 
 } 
 
 .celebridades .semp-r-c-t-icon img, .pj-hyun-dahl .atara-content img { 
-content: url(https://i.postimg.cc/05dBKNTH/Hyumpiro-Mini.png); 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/hyumpi11.png); 
 } 
 
 /*Flashbacks - MIN BAEK HO*/ 
@@ -228,7 +228,7 @@ content: url(https://i.postimg.cc/05dBKNTH/Hyumpiro-Mini.png);
 #p82311 av>a[href="/u835"] img,
 #p86723 av>a[href="/u835"] img,
 #p95913 av>a[href="/u835"] img { 
-content: url(https://i.postimg.cc/X72v0XdX/9Nn-W4KK.png); 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/9nn-w410.png); 
 } 
 
 .pj-calico .atara-content img,
@@ -241,7 +241,7 @@ content: url(https://i.postimg.cc/X72v0XdX/9Nn-W4KK.png);
 #p82311 .semp-r-c-t-icon img,
 #p86723 .semp-r-c-t-icon img,
 #p95913 .semp-r-c-t-icon img { 
-content: url(https://i.postimg.cc/d0Yr9Qtq/Mini-BH.png); 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/mini-b10.png); 
 } 
 
 .pj-calico .atara-name a:before,

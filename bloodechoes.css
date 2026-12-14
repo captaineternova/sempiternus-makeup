@@ -61,6 +61,10 @@ display: none;
 #hyn strong {color:var(--accau5);} 
 .content.clearfix div strong i {color: var(--accau1);} 
 
+.post6:not(#p52484 .post6, #p7 .post6) {
+    background-image:url(https://i29.servimg.com/u/f29/20/62/41/67/5u-dvy10.jpg) !important;
+}   
+
 /*EDICIÓN AMBIENTAL*/ 
 body { 
 --accau1:#571414; 
@@ -71,7 +75,7 @@ body {
 --grd: linear-gradient(to left, var(--accau1), var(--accau2)); 
 --grd-2: linear-gradient(to left, var(--accau1), var(--accau2)); 
 --acento-base:var(--accau1);
---header-img: url(https://i29.servimg.com/u/f29/20/62/41/67/image15.png);
+--header-img: url(https://i29.servimg.com/u/f29/20/62/41/67/img_0213.png);
 }
 
 sprd:before {content:"—˖⁺‧₊☽◯☾₊‧⁺˖—" !important;color: var(--accau5) !important;}
@@ -86,12 +90,12 @@ content: "\f186" !important;
 } 
 
 .sem-header { 
-background-image: url(https://i29.servimg.com/u/f29/20/62/41/67/image15.png); 
+background-image: url(https://i29.servimg.com/u/f29/20/62/41/67/img_0213.png); 
 } 
 
 body, body.night { 
 margin-top: 0 !important; 
-background: url(https://i29.servimg.com/u/f29/20/62/41/67/image14.png), var(--bckg-1); 
+background: url(https://i29.servimg.com/u/f29/20/62/41/67/img_0212.png), var(--bckg-1); 
 background-attachment: fixed; 
 background-position: center; 
 background-size: cover; 

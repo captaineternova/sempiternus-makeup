@@ -61,7 +61,7 @@ display: none;
 #hyn strong {color:var(--accau5);} 
 .content.clearfix div strong i {color: var(--accau1);} 
 
-.post6:not(#p52484 .post6, #p7 .post6) {
+.post6-cabecera:not(#p52484 .post6-cabecera, #p7 .post6-cabecera) {
     background-image:url(https://i29.servimg.com/u/f29/20/62/41/67/5u-dvy10.jpg) !important;
 }   
 

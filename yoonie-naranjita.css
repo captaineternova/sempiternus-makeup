@@ -1,0 +1,11 @@
+/*Avatares*/
+av>a[href="/u1057"] img,
+.pj-yoonie-fuyuhara .atara-avatar img { 
+content: url(https://i.servimg.com/u/f12/20/16/49/99/tm/yoonie21.png); 
+} 
+
+/*Miniaturas*/ 
+.celebridades .semp-r-c-t-icon img,
+.pj-yoonie-fuyuhara .atara-content img { 
+content: url(https://i.servimg.com/u/f12/20/16/49/99/tm/yoonie19.png); 
+} 

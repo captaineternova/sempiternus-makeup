@@ -4,13 +4,27 @@ av>a[href="/u1057"] img,
 content: url(https://i.servimg.com/u/f12/20/16/49/99/tm/yoonie21.png); 
 } 
 
+av>a[href="/u1020"] img,
+.pj-yuki-fuyuhara .atara-avatar img { 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/fbav10.png); 
+} 
+
 /*Miniaturas*/ 
 .celebridades .semp-r-c-t-icon img,
 .pj-yoonie-fuyuhara .atara-content img { 
 content: url(https://i.servimg.com/u/f12/20/16/49/99/tm/yoonie19.png); 
 } 
 
-/*Firma*/
+.sami .semp-r-c-t-icon img,
+.pj-yuki-fuyuhara .atara-content img { 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/fbmini10.png); 
+} 
+
+/*Firmas*/
 .firma-yn>div {
   background-image:url(https://64.media.tumblr.com/02147e44dc700c31e4788def9293345b/a9e40dcec922a43c-d4/s540x810/7b857f4ddf6849deea77f8c165e00b4b085a9e3e.gif) !important;
 }
+
+.yukifuyuhara #fimg1 { 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/fbfirm10.png); 
+} 

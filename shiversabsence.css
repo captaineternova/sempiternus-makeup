@@ -58,7 +58,9 @@ width:94em;
 display: none; 
 } 
 
-#p86546 .semp-r-c-t-icon img {content: url(https://i.postimg.cc/nL0gj897/Mini-So-A.png)} 
+#p86546 .semp-r-c-t-icon img,
+.pj-eternova .atara-content img
+{content: url(https://i.postimg.cc/nL0gj897/Mini-So-A.png)} 
 
 #p86546 .semp-r-c-t-datos.icon-grupo { 
 display: none; 

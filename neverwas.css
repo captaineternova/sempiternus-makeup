@@ -35,7 +35,7 @@ width:94em;
 display: none; 
 } 
 
-#p100574 .semp-r-c-t-icon img {content: url(https://i.postimg.cc/MpxVXKqB/Mini-NW1.png)} 
+#p100574 .semp-r-c-t-icon img {content: url(https://i29.servimg.com/u/f29/20/62/41/67/image24.png)} 
 
 #p100574 .semp-r-c-t-datos.icon-grupo { 
 display: none; 
@@ -187,6 +187,13 @@ a.credito:hover {
 
 .signature_div {visibility: hidden;height: 0px;} 
 
+/*COMPILADO IMAGENES PRIMER POST*/
+#p100574 .poste7-hi {background-image:url(https://i29.servimg.com/u/f29/20/62/41/67/nwim210.png);}
+.imagencostado > img {content:url(https://i29.servimg.com/u/f29/20/62/41/67/nwim110.png);}
+#harunw > img {content:url(https://i29.servimg.com/u/f29/20/62/41/67/nwas-m10.png);}
+#xiannw > img {content:url(https://i29.servimg.com/u/f29/20/62/41/67/nwas-m11.png);}
+.poste7-hi {background-image:url(https://i29.servimg.com/u/f29/20/62/41/67/nw-p10.png);}
+
 /*EDICIÓN AMBIENTAL*/ 
 body { 
 --accau1:#a45e43; 
@@ -196,8 +203,21 @@ body {
 --grd: linear-gradient(to left, var(--accau1), var(--accau2)); 
 --grd-2: linear-gradient(to left, var(--accau1), var(--accau2)); 
 --acento-base:var(--accau1);
---header-img: url(https://i.postimg.cc/GpKxGYHD/Header-NW.png);
+--header-img: url(https://i29.servimg.com/u/f29/20/62/41/67/img_0212.jpg);
 } 
+
+.sem-header { 
+background-image: url(https://i29.servimg.com/u/f29/20/62/41/67/img_0212.jpg); 
+} 
+
+body, body.night { 
+margin-top: 0 !important; 
+background: url(https://i29.servimg.com/u/f29/20/62/41/67/img_0218.png), var(--bckg-1); 
+background-attachment: fixed; 
+background-position: center; 
+background-size: cover; 
+min-width: 1200px; 
+}
 
 #imglateral {
     background: url(https://placehold.co/368x575);
@@ -208,18 +228,6 @@ body {
     font-family: 'FontAwesome' !important;
 }
 
-.sem-header { 
-background-image: url(https://i.postimg.cc/GpKxGYHD/Header-NW.png); 
-} 
-
-body, body.night { 
-margin-top: 0 !important; 
-background: url(https://i.postimg.cc/QMmJ15HT/Fondo-NW.png), var(--bckg-1); 
-background-attachment: fixed; 
-background-position: center; 
-background-size: cover; 
-min-width: 1200px; 
-}
 
 .atara-name {
     --gradiente-pj: linear-gradient(to right, var(--accau1), var(--accau2));
@@ -327,21 +335,21 @@ display: none;
 /*Avatares*/ 
 av>a[href="/u1246"] img,
 .pj-cheng-wuxian .atara-avatar img { 
-content: url(https://i.postimg.cc/HnpqZdr0/Nwas-AVW.png); 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/image26.png); 
 } 
 
 av>a[href="/u1247"] img,
 .pj-haru-stormgaard .atara-avatar img { 
-content: url(https://i.postimg.cc/hvSkycXL/Nwas-AVH.png); 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/image25.png); 
 } 
 
 /*Miniaturas*/ 
 .sanidad .semp-r-c-t-icon img,
 .pj-haru-stormgaard .atara-content img { 
-content: url(https://i.postimg.cc/HnpqZdr5/Nwas-Min-H.png); 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/nwas-m10.png); 
 } 
 
 .empresarios .semp-r-c-t-icon img,
 .pj-cheng-wuxian .atara-content img { 
-content: url(https://i.postimg.cc/90W68CDZ/Nwas-Min-W.png); 
+content: url(https://i29.servimg.com/u/f29/20/62/41/67/nwas-m11.png); 
 } 

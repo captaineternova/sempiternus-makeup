@@ -51,7 +51,7 @@ display: none;
 
 .content.clearfix div strong i {color: var(--accau1);} 
 
-eternova sprd:before {content:"━━━━⊱⋆⊰━━━━" !important;color: var(--accau1) !important;}
+sprd:before {content:"━━━━⊱⋆⊰━━━━" !important;color: var(--accau1) !important;}
 
 a.credito {
     margin: 0 auto;

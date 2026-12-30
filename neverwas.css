@@ -35,7 +35,10 @@ width:94em;
 display: none; 
 } 
 
-#p100574 .semp-r-c-t-icon img {content: url(https://i29.servimg.com/u/f29/20/62/41/67/image24.png)} 
+#p100574 .semp-r-c-t-icon img,
+.pj-eternove .atara-content img {
+    content: url(https://i29.servimg.com/u/f29/20/62/41/67/image24.png);
+} 
 
 #p100574 .semp-r-c-t-datos.icon-grupo { 
 display: none; 

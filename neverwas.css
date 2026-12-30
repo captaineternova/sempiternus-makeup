@@ -188,11 +188,11 @@ a.credito:hover {
 .signature_div {visibility: hidden;height: 0px;} 
 
 /*COMPILADO IMAGENES PRIMER POST*/
-#p100574 .poste7-hi {background-image:url(https://i29.servimg.com/u/f29/20/62/41/67/nwim210.png);}
 .imagencostado > img {content:url(https://i29.servimg.com/u/f29/20/62/41/67/nwim110.png);}
 #harunw > img {content:url(https://i29.servimg.com/u/f29/20/62/41/67/nwas-m10.png);}
 #xiannw > img {content:url(https://i29.servimg.com/u/f29/20/62/41/67/nwas-m11.png);}
 .poste7-hi {background-image:url(https://i29.servimg.com/u/f29/20/62/41/67/nw-p10.png);}
+#p100574 .poste7-hi {background-image:url(https://i29.servimg.com/u/f29/20/62/41/67/nwim210.png);}
 
 /*EDICIÓN AMBIENTAL*/ 
 body { 
